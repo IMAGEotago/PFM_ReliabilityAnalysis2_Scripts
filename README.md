@@ -52,11 +52,12 @@ This pipeline allows for a test-retest reliability analysis to be completed on r
     - Run exclude_zeros_final.sh: Allows for zeros to be excluded from mean calculations in cortical data
     - This is an optional step that can be included based on cortical data quality
   
-10) Merge group data and BET for visualisation of group and individual data:
+
+
+
+Some extra stuff:
  - Run merge.sh (to merge individual data so can see group visualisation)
  - Run bet.sh (to do brain extraction for visualisation of individual and group T1). Will need to download HCP S1200 group average data set to run BET and for group visualisation (below)
-
-12) Some extra stuff:
-   - A link for doing group-average template overlays/parcellations and instructions: https://github.com/edickie/ciftify/blob/master/ciftify/data/HCP_S1200_GroupAvg_v1/ReleaseNotes_HCP_S1200_GroupAvg_v1.txt
-   - HCP S1200 group average dataset:
+ - A link for doing group-average template overlays/parcellations and instructions: https://github.com/edickie/ciftify/blob/master/ciftify/data/HCP_S1200_GroupAvg_v1/ReleaseNotes_HCP_S1200_GroupAvg_v1.txt
+ - HCP S1200 group average dataset:
    https://balsa.wustl.edu/gKm1?version=Z4B15
